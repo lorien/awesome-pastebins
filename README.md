@@ -86,7 +86,8 @@ Non-authenticated users can create pastes.
 - https://paste01.pythonanywhere.com
 - https://pastesite.com
 - https://birta.dev/tools/html-to-link
-  
+- https://dpaste.org
+
 ## Authenticated Pastebins
 
 Only authenticated users can create pastes.
@@ -136,7 +137,6 @@ Dead pastebin services. All pastes are removed.
 - https://paste.mozilla.org (alias: pastebin.mozilla.org)
 - https://ide.geeksforgeeks.org
 - https://pastefs.com
-- https://dpaste.org
 - https://www.paste4btc.com
 - https://paste.mod.gg
 - https://paste.ubuntu.com
