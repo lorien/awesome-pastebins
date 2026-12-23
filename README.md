@@ -87,6 +87,7 @@ Non-authenticated users can create pastes.
 - https://pastesite.com
 - https://birta.dev/tools/html-to-link
 - https://dpaste.org
+- https://www.defu5.top/
 
 ## Authenticated Pastebins
 
